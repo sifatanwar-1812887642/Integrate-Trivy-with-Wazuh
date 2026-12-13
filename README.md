@@ -19,39 +19,73 @@ A selected HIGH finding, `CVE-2026-58280`, was forwarded and generated Wazuh rul
 
 ## Evidence screenshots
 
-The screenshots below are taken from the project report. To display them directly in this README, upload each image to GitHub (for example, by dragging it into a GitHub Issue draft) and replace the corresponding `PASTE_IMAGE_URL_...` placeholder with the generated image URL. The image files are not yet hosted in this repository, so these placeholders must be replaced before the images will render.
+The following 15 original screenshots were extracted from the supplied project report. Click a screenshot to see it at full size.
 
 ### 1. Trivy installation and setup
 
-| Evidence | Screenshot |
-|---|---|
-| WinGet package search | `PASTE_IMAGE_URL_FIGURE_02` |
-| Trivy installation | `PASTE_IMAGE_URL_FIGURE_03` |
-| Trivy version verification | `PASTE_IMAGE_URL_FIGURE_04` |
-| Vulnerability database download | `PASTE_IMAGE_URL_FIGURE_05` |
+**WinGet package search**
+
+[![WinGet package search](screenshots/01_WinGet_Search.png)](screenshots/01_WinGet_Search.png)
+
+**Trivy installation**
+
+[![Trivy installation](screenshots/02_Trivy_Installation.png)](screenshots/02_Trivy_Installation.png)
+
+**Trivy version verification**
+
+[![Trivy version verification](screenshots/03_Trivy_Version.png)](screenshots/03_Trivy_Version.png)
+
+**Vulnerability database download**
+
+[![Vulnerability database download](screenshots/04_Vulnerability_DB_Download.png)](screenshots/04_Vulnerability_DB_Download.png)
 
 ### 2. Vulnerability scanning and findings
 
-| Evidence | Screenshot |
-|---|---|
-| Baseline vulnerability scan | `PASTE_IMAGE_URL_FIGURE_06` |
-| Targeted scan of `C:\\ClickFixAgent` | `PASTE_IMAGE_URL_FIGURE_07` |
-| Vulnerability summary | `PASTE_IMAGE_URL_FIGURE_08` |
-| Severity counts | `PASTE_IMAGE_URL_FIGURE_09` |
-| Detailed vulnerability table | `PASTE_IMAGE_URL_FIGURE_10` |
-| PowerShell vulnerability records | `PASTE_IMAGE_URL_FIGURE_11` |
-| Additional HIGH-severity findings | `PASTE_IMAGE_URL_FIGURE_12` |
+**Baseline filesystem scan**
+
+[![Baseline filesystem scan](screenshots/05_Baseline_Scan.png)](screenshots/05_Baseline_Scan.png)
+
+**Baseline vulnerability summary**
+
+[![Baseline vulnerability summary](screenshots/06_Vulnerability_Summary.png)](screenshots/06_Vulnerability_Summary.png)
+
+**Targeted scan of C:\ClickFixAgent**
+
+[![Targeted scan of C:\ClickFixAgent](screenshots/07_Targeted_Scan.png)](screenshots/07_Targeted_Scan.png)
+
+**Per-target vulnerability counts**
+
+[![Per-target vulnerability counts](screenshots/08_Target_Vulnerability_Counts.png)](screenshots/08_Target_Vulnerability_Counts.png)
+
+**Detailed vulnerability table**
+
+[![Detailed vulnerability table](screenshots/09_Detailed_Vulnerability_Table.png)](screenshots/09_Detailed_Vulnerability_Table.png)
+
+**PowerShell vulnerability records**
+
+[![PowerShell vulnerability records](screenshots/10_PowerShell_Vulnerability_Records.png)](screenshots/10_PowerShell_Vulnerability_Records.png)
+
+**Additional HIGH-severity findings**
+
+[![Additional HIGH-severity findings](screenshots/11_Additional_High_Findings.png)](screenshots/11_Additional_High_Findings.png)
 
 ### 3. Wazuh integration and alert validation
 
-| Evidence | Screenshot |
-|---|---|
-| Synthetic CRITICAL event used for rule testing (not a real finding) | `PASTE_IMAGE_URL_FIGURE_14` |
-| Wazuh dashboard alert for rule `100552` | `PASTE_IMAGE_URL_FIGURE_15` |
-| Expanded Wazuh alert details | `PASTE_IMAGE_URL_FIGURE_16` |
-| Additional alert details | `PASTE_IMAGE_URL_FIGURE_17` |
+**Synthetic CRITICAL event — rule test only, not an actual finding**
 
-> **Note:** Figure 1 and Figure 13 did not contain embedded screenshot images in the supplied report. The evidence index documents all 15 extracted screenshots and their intended placement.
+[![Synthetic CRITICAL event — rule test only, not an actual finding](screenshots/12_Synthetic_Critical_Rule_Test.png)](screenshots/12_Synthetic_Critical_Rule_Test.png)
+
+**Wazuh dashboard alert for rule 100552**
+
+[![Wazuh dashboard alert for rule 100552](screenshots/13_Wazuh_Dashboard_Alert.png)](screenshots/13_Wazuh_Dashboard_Alert.png)
+
+**Expanded Wazuh alert details**
+
+[![Expanded Wazuh alert details](screenshots/14_Expanded_Alert_Details.png)](screenshots/14_Expanded_Alert_Details.png)
+
+**Additional alert details**
+
+[![Additional alert details](screenshots/15_Additional_Alert_Details.png)](screenshots/15_Additional_Alert_Details.png)
 
 ## Scope and limitations
 
@@ -64,7 +98,8 @@ The screenshots below are taken from the project report. To display them directl
 ## Repository contents
 
 - `docs/technical-report.md` — implementation, validation, results, and limitations.
-- `docs/evidence-index.md` — placement guide for the 15 screenshots embedded in the original report.
+- `docs/evidence-index.md` — index and original SHA-1 hashes for all 15 screenshots.
+- `screenshots/` — original PNG evidence images.
 - `configs/windows/wazuh-agent-localfile.xml` — Wazuh Agent log collection snippet.
 - `configs/wazuh/local_rules.xml` — custom Wazuh rules.
 - `scripts/windows/scan-and-export.ps1` — reference PowerShell workflow.
